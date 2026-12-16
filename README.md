@@ -3,7 +3,7 @@
 <h1>NS_ONYX</h1>
 
 <a href="https://github.com/NSakONYX">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=9333EA&center=true&vCenter=true&width=520&height=32&lines=%3E+Building+the+ONYX+ecosystem...;%3E+CLI%2C+Security+%26+Market+Tooling;%3E+Python+%E2%80%A2+Rust+%E2%80%A2+C%2B%2B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=9333EA&center=true&vCenter=true&width=540&height=32&lines=%3E+Building+the+ONYX+ecosystem...;%3E+AI+Automation%2C+Security+%26+Rust+Tools;%3E+Python+%E2%80%A2+Rust+%E2%80%A2+C%2B%2B" alt="Typing SVG" />
 </a>
 
 <p>
@@ -29,9 +29,9 @@
         <b>Role:</b> Software Engineering Student<br/>
         <b>Focus:</b>
         <ul>
-          <li>Systems & Low-Latency (<code>C++</code> / <code>Rust</code>)</li>
-          <li>Local-First Security & Cryptography</li>
-          <li>FinTech & Market Data Tooling</li>
+          <li>AI Automation & LLM Workflows</li>
+          <li>Fast CLI & TUI Tooling in <code>Rust</code></li>
+          <li>Local-First Security & FinTech</li>
         </ul>
         <b>Environment:</b> Linux / Bash • CLI & TUI
       </td>
@@ -39,8 +39,8 @@
         <b><a href="https://github.com/NSakONYX/ONYX-Password-manager">ONYX-Password-manager</a></b><br/>
         Local-first CLI password vault built with Python & SQLite, secured via symmetric Fernet (AES) encryption and <code>PBKDF2-HMAC-SHA256</code>.
         <br/><br/>
-        <b><code>onyx-core</code> & Market Tools</b><br/>
-        High-performance CLI utilities, data pipelines, and terminal interfaces in Rust & C++.
+        <b><code>onyx-core</code> & Rust Ecosystem</b><br/>
+        Lightweight terminal tools, TUI apps, and native Python extensions written in Rust.
       </td>
     </tr>
   </tbody>
