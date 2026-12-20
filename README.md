@@ -31,40 +31,60 @@
 
   <tbody>
     <tr>
-      <td width="50%" valign="top">
+      <td width="50%" align="center" valign="middle">
 
-  **AI & Automation**
+        <h3>AI & Automation</h3>
+        <sub>LLM Integration · Workflow Automation</sub>
 
-  LLM workflows, intelligent automation and Python-based systems.
+        <hr/>
 
-  **Systems Programming**
+        <h3>Systems Programming</h3>
+        <sub>Rust Development · CLI & TUI Tools</sub>
 
-  Efficient CLI and TUI applications developed in Rust.
+        <hr/>
 
-  **Security & FinTech**
+        <h3>Security & FinTech</h3>
+        <sub>Cryptography · Financial Applications</sub>
 
-  Local-first architecture, secure data storage and financial software.
+        <hr/>
 
-  **Environment**
+        <h3>Development Environment</h3>
+        <code>Linux</code> · <code>Bash</code> · <code>Git</code> · <code>CLI</code>
 
-  `Linux` · `Bash` · `CLI` · `TUI`
+      </td>
 
-  </td>
-  <td width="50%" valign="top">
+      <td width="50%" align="center" valign="middle">
 
-  **[ONYX Password Manager](https://github.com/NSakONYX/ONYX-Password-manager)**
+        <h3>
+          <a href="https://github.com/NSakONYX/ONYX-Password-manager">
+            ONYX Password Manager
+          </a>
+        </h3>
 
-  Local-first password vault built with Python and SQLite, using Fernet encryption and PBKDF2-HMAC-SHA256.
+        <p>
+          Local-first password vault using Fernet encryption
+          and PBKDF2-HMAC-SHA256.
+        </p>
 
-  `Python` · `SQLite` · `Cryptography`
+        <code>Python</code> · <code>SQLite</code> · <code>Cryptography</code>
 
-  **[ONYX CryptoCLI](https://github.com/NSakONYX/ONYX-CryptoCLI)**
+        <hr/>
 
-  Rust-based cryptocurrency market monitoring tool featuring an interactive terminal interface, automatically refreshed market data via the Binance REST API, and a modular architecture for future price alerts and analytics.
+        <h3>
+          <a href="https://github.com/NSakONYX/ONYX-CryptoCLI">
+            ONYX CryptoCLI
+          </a>
+        </h3>
 
-  `Rust` · `Crossterm` · `Serde` · `ureq` · `REST API`
+        <p>
+          Rust-based cryptocurrency market monitoring tool
+          with automatically refreshed Binance market data
+          and an interactive terminal interface.
+        </p>
 
-  </td>
+        <code>Rust</code> · <code>Crossterm</code> · <code>Serde</code> · <code>ureq</code> · <code>REST API</code>
+
+      </td>
     </tr>
   </tbody>
 </table>
