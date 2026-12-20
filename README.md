@@ -32,58 +32,41 @@
   <tbody>
     <tr>
       <td width="50%" align="center" valign="middle">
-
         <h3>AI & Automation</h3>
         <sub>LLM Integration · Workflow Automation</sub>
-
         <hr/>
-
         <h3>Systems Programming</h3>
         <sub>Rust Development · CLI & TUI Tools</sub>
-
         <hr/>
-
         <h3>Security & FinTech</h3>
         <sub>Cryptography · Financial Applications</sub>
-
         <hr/>
-
         <h3>Development Environment</h3>
         <code>Linux</code> · <code>Bash</code> · <code>Git</code> · <code>CLI</code>
-
       </td>
-
       <td width="50%" align="center" valign="middle">
-
         <h3>
           <a href="https://github.com/NSakONYX/ONYX-Password-manager">
             ONYX Password Manager
           </a>
         </h3>
-
         <p>
           Local-first password vault using Fernet encryption
           and PBKDF2-HMAC-SHA256.
         </p>
-
         <code>Python</code> · <code>SQLite</code> · <code>Cryptography</code>
-
         <hr/>
-
         <h3>
           <a href="https://github.com/NSakONYX/ONYX-CryptoCLI">
             ONYX CryptoCLI
           </a>
         </h3>
-
         <p>
           Rust-based cryptocurrency market monitoring tool
           with automatically refreshed Binance market data
           and an interactive terminal interface.
         </p>
-
         <code>Rust</code> · <code>Crossterm</code> · <code>Serde</code> · <code>ureq</code> · <code>REST API</code>
-
       </td>
     </tr>
   </tbody>
