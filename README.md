@@ -1,12 +1,6 @@
 <div align="center">
 
-  <h1>NS_ONYX</h1>
-
-  <p>
-    <b>Software Engineering Student</b>
-    <br/>
-    <sub>AI Automation · Systems Programming · Security</sub>
-  </p>
+  <h1>NS_ONYX <sub>· Software Engineering Student</sub></h1>
 
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=9333EA&center=true&vCenter=true&width=540&height=32&lines=%3E+Building+the+ONYX+ecosystem...;%3E+Developing+local-first+software...;%3E+Engineering+efficient+tools..." alt="Typing SVG" />
 
@@ -64,11 +58,11 @@
 
   `Python` · `SQLite` · `Cryptography`
 
-  **onyx-core & Rust Ecosystem**
+  **[ONYX CryptoCLI](https://github.com/NSakONYX/ONYX-CryptoCLI)**
 
-  Lightweight terminal utilities, TUI applications and native Python extensions.
+  Rust-based cryptocurrency market monitoring tool featuring an interactive terminal interface, automatically refreshed market data via the Binance REST API, and a modular architecture for future price alerts and analytics.
 
-  `Rust` · `Python` · `CLI`
+  `Rust` · `Crossterm` · `Serde` · `ureq` · `REST API`
 
   </td>
     </tr>
